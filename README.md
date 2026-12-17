@@ -1,0 +1,1 @@
+# Temel-kod-renme-oyunu-soru-
